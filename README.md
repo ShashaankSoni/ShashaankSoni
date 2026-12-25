@@ -35,9 +35,9 @@ Aesthetic Windows lock-screen lyric visualizer and music-reactive display edge l
 <td width="50%" valign="top">
 
 ### 🧪 [TestPulse](https://github.com/ShashaankSoni/TestPulse)
-A web project built to make testing and quality workflows easier to explore.
+A competitive exam prep app for students, built to help learners practice, track progress, and prepare with confidence.
 
-[Open project](https://github.com/ShashaankSoni/TestPulse) · [Live demo](https://testpulse-rho.vercel.app)
+[🚀 Open TestPulse](https://testpulse-rho.vercel.app) · [View source](https://github.com/ShashaankSoni/TestPulse)
 
 </td>
 </tr>
