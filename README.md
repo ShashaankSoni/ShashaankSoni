@@ -79,7 +79,11 @@ A Python tool that generates a QR code from a URL you provide.
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShashaankSoni&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats for ShashaankSoni" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShashaankSoni&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShashaankSoni&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShashaankSoni/ShashaankSoni/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShashaankSoni/ShashaankSoni/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ShashaankSoni/ShashaankSoni/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
