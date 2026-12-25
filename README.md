@@ -31,6 +31,8 @@ Aesthetic Windows lock-screen lyric visualizer and music-reactive display edge l
 
 `JavaScript` · `Windows` · `Spotify`
 
+[⬇️ Download for Windows (.exe)](https://github.com/ShashaankSoni/constellation-lyrics/releases/download/v1.0.3/Constellation-Lyrics-Setup-1.0.3.exe) · [View releases](https://github.com/ShashaankSoni/constellation-lyrics/releases)
+
 </td>
 <td width="50%" valign="top">
 
