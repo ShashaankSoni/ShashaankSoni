@@ -5,6 +5,7 @@
 <a href="https://github.com/ShashaankSoni"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+useful+things+with+code;Exploring+AI%2FML+and+data-driven+solutions;Turning+ideas+into+real+projects" alt="Animated introduction" /></a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ShashaankSoni-181717?style=for-the-badge&logo=github)](https://github.com/ShashaankSoni)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shashaank-soni-0a3a1238b/)
 [![Repositories](https://img.shields.io/badge/Public%20projects-4-2563EB?style=for-the-badge&logo=github)](https://github.com/ShashaankSoni?tab=repositories)
 
 </div>
