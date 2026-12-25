@@ -28,7 +28,7 @@ I'm a Computer Science student passionate about technology, software development
 <td width="50%" valign="top">
 
 ### ✨ [Noctune](https://github.com/ShashaankSoni/constellation-lyrics)
-Aesthetic Windows lock-screen lyric visualizer and music-reactive display edge lighting for Spotify, featuring constellation typography and custom RGB themes.
+A Windows lock-screen lyric visualizer for Spotify, pairing music-reactive edge lighting with constellation-inspired typography and customizable RGB themes.
 
 `JavaScript` · `Windows` · `Spotify`
 
